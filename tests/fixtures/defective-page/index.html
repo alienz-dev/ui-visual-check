@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defective Page — E2E Test Fixture</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 class="header">Dashboard</h1>
+
+  <div class="content">
+    <p class="low-contrast-text">This text has very low contrast and is hard to read.</p>
+  </div>
+
+  <button class="tiny-button" title="Submit">✓</button>
+
+  <div class="overflow-box">
+    This text is way too long for its container and will overflow without any handling at all.
+  </div>
+
+  <div class="list-container">
+    <!-- Empty container — no empty state message -->
+  </div>
+
+  <img src="logo.png">
+
+  <p class="forced-style">This uses !important overrides.</p>
+</body>
+</html>

@@ -1,0 +1,56 @@
+/* Defective CSS — intentional violations for E2E testing */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.header {
+  color: #333;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+.content {
+  color: #666;
+  padding: 12px;
+  margin: 20px;
+}
+
+.low-contrast-text {
+  color: #cccccc;
+  background-color: #ffffff;
+  font-size: 14px;
+  padding: 8px;
+}
+
+.tiny-button {
+  width: 20px;
+  height: 20px;
+  background: #0066ff;
+  border: none;
+  cursor: pointer;
+}
+
+.overflow-box {
+  width: 100px;
+  height: 30px;
+  font-size: 16px;
+}
+
+.list-container {
+  min-height: 100px;
+  border: 1px solid #eee;
+}
+
+.forced-style {
+  color: #ff0000 !important;
+  margin: 15px !important;
+}
+
+.badge {
+  z-index: 999;
+  padding: 4px;
+}
